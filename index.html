@@ -1,0 +1,348 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#40251f">
+  <title>Happy New Year ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- PANTALLA 1 -->
+<main class="intro-screen active" id="welcome-screen">
+  <div class="intro-gif-space">
+    <img src="img/cinnamonroll.gif" alt="Cinnamoroll"
+         onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+    <div class="intro-gif-placeholder" style="display:none;">GIF DE CINNAMOROLL</div>
+  </div>
+
+  <h1>Happy New Year ♡</h1>
+  <p class="intro-small-note">before the new year begins...</p>
+
+  <button class="intro-button" type="button"
+          onclick="showScreen('message-screen')">
+    A little something for you
+  </button>
+</main>
+
+<!-- PANTALLA 2 -->
+<section class="intro-screen" id="message-screen">
+  <div class="intro-gif-space">
+    <img src="img/flores.gif" alt="Flores"
+         onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+    <div class="intro-gif-placeholder" style="display:none;">GIF DE FLORES</div>
+  </div>
+
+  <h1>For you, with love ♡</h1>
+
+  <p class="intro-message">
+    Espero que este nuevo año te traiga momentos hermosos, pequeñas razones para sonreír y todo lo que tu corazón ha estado deseando.
+  </p>
+
+  <p class="intro-message">
+    Gracias por ser alguien tan linda y especial. Espero que nunca olvides cuánta luz traes a las vidas de quienes te rodean.
+  </p>
+
+  <p class="intro-message">
+    I'm really glad I get to know you.
+  </p>
+
+  <button class="intro-button" type="button" onclick="enterWebsite()">
+    ENTER THE WEBSITE ♡
+  </button>
+</section>
+
+<!-- BLOG ORIGINAL -->
+<div class="site" id="main-website">
+
+  <div class="lace-divider lace-top" aria-hidden="true"></div>
+
+  <header>
+    <div class="tiny">A LITTLE PLACE MADE WITH LOVE</div>
+    <h1>Happy New Year My Dear ♡</h1>
+    <p>A tiny corner of the internet, made just for you.</p>
+    <div class="decoration">୨୧ ♡ ୨୧</div>
+  </header>
+
+  <div class="lace-divider" aria-hidden="true"></div>
+
+  <div class="layout">
+
+    <!-- LEFT COLUMN -->
+    <aside class="column">
+
+      <section class="widget" id="about">
+        <div class="about-topline">
+          <span>♡ PERSONAL BLOG</span>
+          <span>EST. [2027]</span>
+        </div>
+
+        <h3 class="about-title">୨୧ her little universe</h3>
+        <p class="about-subtitle">The prettiest girl in the world.</p>
+
+        <div class="about-photo-wrap">
+          <div class="photo-frame profile-photo">
+            <img src="img/pperfil.jpg" alt="Fotografía de perfil">
+          </div>
+        </div>
+
+        <div class="decoration">୨୧ ── ♡ ── ୨୧</div>
+
+        <div class="about-name">
+          <span>Jenifer</span>
+        </div>
+
+        <div class="about-label">GET TO KNOW HER</div>
+
+        <div class="about-profile-card">
+          <div class="about-data">
+            <div class="about-data-item">
+              <span>NICKNAME</span>
+              <strong>Jenini</strong>
+            </div>
+
+            <div class="about-data-item">
+              <span>AGE</span>
+              <strong>15</strong>
+            </div>
+
+            <div class="about-data-item">
+              <span>BIRTHDAY</span>
+              <strong>31/01/11</strong>
+            </div>
+
+            <div class="about-data-item">
+              <span>ZODIAC</span>
+              <strong>Aquarius</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-label">A FEW THINGS SHE LOVES</div>
+
+        <div class="about-tags">
+          <span class="about-tag">♡ Skateboarding</span>
+          <span class="about-tag">♫ Lisa</span>
+          <span class="about-tag">✧ Coraline</span>
+          <span class="about-tag">୨୧ Tgswiiwagaa</span>
+          <span class="about-tag">♡ Miraculous</span>
+        </div>
+
+        <div class="about-label"></div>
+        <div class="about-signature">one of a kind ♡</div>
+
+        <div class="about-bottom">
+          THANK YOU FOR VISITING HER PAGE · ୨୧
+        </div>
+      </section>
+
+      <!-- MUSIC PLAYER: ORIGINAL MARKUP -->
+      <section class="widget" id="mini-music">
+        <h3>♫ Currently playing</h3>
+
+        <div class="vinyl-player">
+          <div class="vinyl-cover">
+            <img id="track-cover" src="img/cddd.jpg" alt="Portada de la canción">
+          </div>
+
+          <div class="vinyl-info">
+            <span class="vinyl-label">NOW PLAYING ♡</span>
+            <h4 id="track-title">V12</h4>
+            <p id="track-artist">LISA</p>
+          </div>
+
+          <audio id="audio-player" preload="metadata"></audio>
+
+          <div class="vinyl-progress">
+            <input type="range" id="seek-bar"
+                   min="0" max="100" value="0"
+                   aria-label="Progreso de reproducción">
+
+            <div class="vinyl-times">
+              <span id="current-time">0:00</span>
+              <span id="duration">0:00</span>
+            </div>
+          </div>
+
+          <div class="vinyl-controls">
+            <button id="previous-track" aria-label="Anterior">◂</button>
+            <button id="play-pause" class="main-play"
+                    aria-label="Reproducir">▶</button>
+            <button id="next-track" aria-label="Siguiente">▸</button>
+            <button id="shuffle-track" aria-label="Aleatorio"
+                    title="Reproducción aleatoria">⤨</button>
+          </div>
+
+          <div class="player-section-label">CHOOSE YOUR ARTIST ♡</div>
+
+          <div class="vinyl-categories">
+            <button class="vinyl-category" data-category="blackpink">BLACKPINK</button>
+            <button class="vinyl-category active" data-category="lisa">LISA</button>
+            <button class="vinyl-category" data-category="jisoo">JISOO</button>
+            <button class="vinyl-category" data-category="jennie">JENNIE</button>
+            <button class="vinyl-category" data-category="rose">ROSÉ</button>
+            <button class="vinyl-category" data-category="all">ALL ♡</button>
+          </div>
+
+          <div class="player-section-label">SONG LIST ♡</div>
+
+          <div class="vinyl-song-list" id="song-list"></div>
+
+          <p class="player-message" id="player-message">
+            V12 is ready to play ♡
+          </p>
+
+          <div class="vinyl-footer">Made with ♡ just for you</div>
+        </div>
+      </section>
+
+      <section class="widget">
+        <div class="photo-frame">
+          <img src="img/skate.jpg" alt="Little reminder">
+        </div>
+      </section>
+
+    </aside>
+
+    <!-- CENTER COLUMN -->
+    <main class="column main-column" id="home">
+
+      <article class="post">
+        <p class="small-note">WELCOME TO YOUR LITTLE CORNER ♡</p>
+        <h2>So, this is all yours...</h2>
+
+        <div class="photo-frame main-photo">
+          <img src="img/opp.jpg" alt="Fotografía principal">
+        </div>
+
+        <p>
+          Feliz Año Nuevo, corazón. Te hice este pequeño detalle, ya que no puedo darte uno físico. Solo quiero expresar una vez más mis sentimientos y darte las gracias por darme la oportunidad este año de poder estar junto a ti. Doy gracias al universo por haberte conocido. Este año fue muy especial gracias a ti.
+        </p>
+
+        <div class="decoration">♡ ୨୧ ♡</div>
+
+        <p class="small-note">
+          Made with affection, and with you in mind.
+        </p>
+      </article>
+
+      <article class="post" id="interests">
+        <p class="small-note">01 — THINGS YOU LOVE</p>
+        <h2>A collection of your little worlds</h2>
+
+        <p>
+          Biennn, ya es primero de enero y ha sido casi medio año desde la primera vez que hablamos. Ha sido la primera Navidad y el primer Año Nuevo que pasamos juntas y solo con eso lo hace muchísimo más especial. Eres lo mejor que me pasó en 2026. Un año que lo planeé muy aburrido, tú lo hiciste muy emocionante. En ocasiones, cuando no tenía ganas de ir al colegio, lo único que me motivaba era verte. Nunca serían suficientes las disculpas por haberlo arruinado la primera vez y estoy agradecida por darme la oportunidad de volver a ser tu amiga. Nunca olvides que eres muy especial para mí, aunque a veces me comporte como una tonta y te haga dudar. Te quiero, te adoro y hasta el día que me lo permitas estaré contigo. Cada día armando un poco más de confianza y cariño. Me haces la persona más feliz del mundo dándome los buenos días, eres la razón de un millón de sonrisas y te has convertido en parte de mi vida. Eres tan increíble, linda, graciosa, maravillosa... No hay palabras suficientes para describirte. Gracias por ser tú. Gracias por hablarme, por escucharme y hacerme reír.
+        </p>
+      </article>
+
+      <article class="post" id="memories">
+        <p class="small-note">02 — </p>
+        <h2>偏爱</h2>
+
+        <div class="photo-frame memory-photo">
+          <img src="img/real.jpg" alt="Un recuerdo especial">
+        </div>
+
+        <p>
+          Cada canción linda me hace pensar en ti, cada vez que pasa algo en mi vida pienso en contártelo, cada vez que estoy feliz, triste o enojada pienso en ti. Pienso en ti todo el tiempo. Quisiera contarte todo y a la vez nada. Da miedo ser intensa. Veo cualquier cosa que mínimamente has dicho que te gusta y no puedo evitar que vengas a mi mente. Siento que mi mente vive en un constante bucle de pensamientos donde, sin importar cuántas vueltas dé, siempre termino pensando en ti.
+        </p>
+
+        <div class="decoration">✧ ♡ ✧</div>
+      </article>
+
+    </main>
+
+    <!-- RIGHT COLUMN -->
+    <aside class="column" id="music">
+
+      <section class="widget">
+        <h3>♫ 爱</h3>
+
+        <p>
+          A collection of songs that deserve their own little corner here.
+        </p>
+
+        <div class="spotify-container">
+          <iframe
+            src="https://open.spotify.com/embed/playlist/4hCLnjdFNRyAdeKpIg73Nn?utm_source=generator&theme=0"
+            width="100%"
+            height="450"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy"
+            title="Our little playlist">
+          </iframe>
+        </div>
+      </section>
+
+      <section class="widget">
+        <p>
+          Cada día pesado y deprimente, aunque evitaba hablarte, un pequeño mensaje tuyo lo hacía más ligero. Prometí no ser tan difícil y dejar de huir cada vez que algo está mal conmigo. No quiero que cosas como esa hagan que te alejes de mí. Eres lo suficientemente importante para querer mejorar en eso y que te quedes conmigo.
+        </p>
+      </section>
+
+      <section class="widget">
+        <div class="gallery">
+          <div class="photo-frame">
+            <img src="img/izquierda.jpg" alt="Galería 1">
+          </div>
+          <div class="photo-frame">
+            <img src="img/conizq.jpg" alt="Galería 2">
+          </div>
+          <div class="photo-frame">
+            <img src="img/condere.jpg" alt="Galería 3">
+          </div>
+          <div class="photo-frame">
+            <img src="img/derecha.jpg" alt="Galería 4">
+          </div>
+        </div>
+      </section>
+
+      <article class="post">
+        <h2>So...</h2>
+
+        <p>
+          Espero que este año tengamos muchos más momentos, salgamos, nos tomemos fotitos y hagamos muchos recuerdos juntas. Tengamos más Navidades y Años Nuevos. Espero que sigas estando en mi futuro.
+        </p>
+
+        <div class="decoration">୨୧</div>
+      </article>
+
+      <section class="widget">
+        <div class="photo-frame">
+          <img src="img/note.jpg" alt="A little note">
+        </div>
+
+        <div class="decoration">♡</div>
+      </section>
+
+    </aside>
+
+  </div>
+
+  <!-- FULL WIDTH LETTER -->
+  <article class="post letter-post" id="letter">
+    <div class="photo-frame memory-photo">
+      <img src="img/final.jpg" alt="Imagen para la carta">
+    </div>
+
+    <div class="decoration">♡ ୨୧ ♡</div>
+
+    <p class="small-note">
+      TANKIU POR LEER HASTA AQUÍ MHWAMHWA FELIZ 2027
+    </p>
+  </article>
+
+  <footer>
+    <p>Made with <span>♡</span> and a little bit of magic.</p>
+    <p>For you, always in this little corner of the internet.</p>
+    <span>୨୧ ───────────── ୨୧</span>
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
